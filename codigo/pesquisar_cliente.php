@@ -50,7 +50,7 @@ if (isset($_GET['valor'])) {
             mysqli_stmt_bind_param($comando, "ss", $valor, $valor);
 
             mysqli_stmt_execute($comando);
-            $animal = mysqli_stmt_get_result($comando);
+            $cliente = mysqli_stmt_get_result($comando);
 
             while ($cliente = mysqli_fetch_array($cliente)) {
     ?>
