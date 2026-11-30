@@ -11,19 +11,12 @@ if (isset($_GET['valor'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Animais</title>
-    <style>
-        div {
-            border-style: solid;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            width: 240px;
-        }
-    </style>
+    <title>Pesquisar Animais</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-   <h2>Pesquisa de Clientes</h2>
+   <h2>Pesquisa de Animais</h2>
 
     <form action="pesquisar_animais.php">
         Nome: <br>

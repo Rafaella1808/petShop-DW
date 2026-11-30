@@ -3,13 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        table, tr, td {
-            border-style: solid;
-            padding: 20px;
-        }
-    </style>
+    <title>Lista Cliente</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
      <h2>Lista dos Clientes</h2>

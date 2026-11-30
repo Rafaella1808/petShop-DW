@@ -11,15 +11,8 @@ if (isset($_GET['valor'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Clientes</title>
-    <style>
-        div {
-            border-style: solid;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            width: 240px;
-        }
-    </style>
+    <title>Pesquisar Clientes</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

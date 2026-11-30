@@ -23,6 +23,7 @@ $l = mysqli_fetch_array($resultado);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>editar cliente</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Editar Cliente</h1>
