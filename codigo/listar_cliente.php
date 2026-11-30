@@ -42,13 +42,13 @@
                 echo "<td>$telefone</td>";
                 echo "<td>$email</td>";
                 echo "<td>$endereco</td>";
-                
-
-
+            
         }
-            
-            
-            ?>
+?>
     </table>
+<br>
+    <a href="editar_cliente.php"> Editar informações.</a> <br> <br>
+
+
 </body>
 </html>

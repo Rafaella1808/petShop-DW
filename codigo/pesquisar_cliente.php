@@ -44,7 +44,7 @@ if (isset($_GET['valor'])) {
             require_once "conexao.php";
 
             // SELECT * FROM usuario WHERE nome LIKE "%z%" OR apelido LIKE "%z%";
-            $sql = "SELECT * FROM cliente";
+            $sql = "SELECT * FROM cliente WHERE nome LIKE %z%";
             $comando = mysqli_prepare($conexao, $sql);
 
             mysqli_stmt_bind_param($comando, "ss", $valor, $valor);
@@ -56,7 +56,7 @@ if (isset($_GET['valor'])) {
     ?>
                 <div>
                     <p>Nome: <?php echo $cliente['nome']; ?></p>
-                    <p>Usuário: <?php echo $cliente['username']; ?></p>
+                    <p>Email: <?php echo $cliente['email']; ?></p>
 
                 </div>
             <?php

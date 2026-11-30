@@ -10,7 +10,9 @@
     <a href="form_cliente.php"> Cadastrar Cliente.</a> <br> <br>
     <a href="form_animais.php"> Cadastrar animal.</a> <br> <br>
     <a href="form_atendimento.php"> Cadastrar atendimento.</a> <br> <br>
-    <a href="listar_petshop.php"> Olhar a Lista.</a> <br> <br>
+    <a href="listar_animais.php"> Olhar a lista de Animais.</a> <br> <br>
+    <a href="listar_cliente.php"> Olhar a lista de Clientes.</a> <br> <br>
+
 
 </body>
 </html>

@@ -62,9 +62,6 @@
 
         <a href="tela_inicial.php">Voltar</a>
 
-        
-
-
         <input type="submit" value="Cadastrar">
     </form>
 </body>

@@ -44,7 +44,7 @@ if (isset($_GET['valor'])) {
             require_once "conexao.php";
 
             // SELECT * FROM usuario WHERE nome LIKE "%z%" OR apelido LIKE "%z%";
-            $sql = "SELECT * FROM animais";
+            $sql = "SELECT * FROM animais WHERE nome LIKE "%z%"";
             $comando = mysqli_prepare($conexao, $sql);
 
             mysqli_stmt_bind_param($comando, "ss", $valor, $valor);
@@ -56,7 +56,7 @@ if (isset($_GET['valor'])) {
     ?>
                 <div>
                     <p>Nome: <?php echo $animais['nome']; ?></p>
-                    <p>Usuário: <?php echo $animais['username']; ?></p>
+                    <p>Especie: <?php echo $animais['especie']; ?></p>
 
                 </div>
             <?php

@@ -12,6 +12,5 @@
 <a href="form_funcionario.php"> Não tenho cadastro.</a> <br>
 <a href="index.php"> Já sou cadastrado.</a> <br> <br>
 
-
 </body>
 </html>
