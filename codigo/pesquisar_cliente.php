@@ -56,7 +56,9 @@ if (isset($_GET['valor'])) {
     ?>
                 <div>
                     <p>Nome: <?php echo $clientes['nome']; ?></p>
+                    <p>Telefone: <?php echo $clientes['telefone']; ?></p>
                     <p>Email: <?php echo $clientes['email']; ?></p>
+                    <p>Endereço: <?php echo $clientes['endereco']; ?></p>
 
                 </div>
             <?php

@@ -14,5 +14,5 @@ $comando = mysqli_prepare($conexao, $sql);
 mysqli_stmt_bind_param($comando, "ssss", $nome, $telefone, $email, $endereco);
 mysqli_stmt_execute($comando);
 
-header("Location: principal.php");
+header("Location: tela_inicial.php");
 ?>

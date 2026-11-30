@@ -12,8 +12,8 @@
     <a href="form_atendimento.php"> Cadastrar atendimento.</a> <br> <br>
     <a href="listar_animais.php"> Olhar a lista de Animais.</a> <br> <br>
     <a href="listar_cliente.php"> Olhar a lista de Clientes.</a> <br> <br>
-<a href="pesquisar_cliente.php"> Pesquisar cliente.</a> <br> <br>
-
+    <a href="pesquisar_cliente.php"> Pesquisar cliente.</a> <br> <br>
+    <a href="pesquisar_animais.php"> Pesquisar animal.</a> <br> <br>
 
 </body>
 </html>

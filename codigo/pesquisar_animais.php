@@ -23,7 +23,7 @@ if (isset($_GET['valor'])) {
 </head>
 
 <body>
-    <h2>Pesquisa de Animais</h2>
+   <h2>Pesquisa de Clientes</h2>
 
     <form action="pesquisar_animais.php">
         Nome: <br>
@@ -44,10 +44,10 @@ if (isset($_GET['valor'])) {
             require_once "conexao.php";
 
             // SELECT * FROM usuario WHERE nome LIKE "%z%" OR apelido LIKE "%z%";
-            $sql = "SELECT * FROM animais WHERE nome LIKE "%z%"";
+            $sql = "SELECT * FROM animais WHERE nome LIKE ?";
             $comando = mysqli_prepare($conexao, $sql);
 
-            mysqli_stmt_bind_param($comando, "ss", $valor, $valor);
+            mysqli_stmt_bind_param($comando, "s", $valor);
 
             mysqli_stmt_execute($comando);
             $animal = mysqli_stmt_get_result($comando);
@@ -56,7 +56,11 @@ if (isset($_GET['valor'])) {
     ?>
                 <div>
                     <p>Nome: <?php echo $animais['nome']; ?></p>
-                    <p>Especie: <?php echo $animais['especie']; ?></p>
+                    <p>Espécie: <?php echo $animais['especie']; ?></p>
+                    <p>Raça: <?php echo $animais['raca']; ?></p>
+                    <p>Idade: <?php echo $animais['idade']; ?></p>
+                    <p>Sexo: <?php echo $animais['sexo']; ?></p>                  
+                    <p>Dono: <?php echo $animais['idcliente']; ?></p>
 
                 </div>
             <?php
@@ -74,5 +78,4 @@ if (isset($_GET['valor'])) {
     }
     ?>
 </body>
-
 </html>

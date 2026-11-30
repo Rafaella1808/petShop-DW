@@ -21,6 +21,6 @@ mysqli_stmt_bind_param($comando, "sssissi", $nome, $especie, $raca, $idade, $sex
 
 mysqli_stmt_execute($comando);
 
-header("Location: index.php");
+header("Location: tela_inicial.php");
 exit;
 ?>

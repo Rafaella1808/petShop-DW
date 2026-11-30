@@ -2,11 +2,6 @@
 session_start();
 require_once "conexao.php";
 
-// if (!isset($_SESSION['idaniamis'])) {
-//     header("Location: index.php");
-//     exit;
-// }
-
 $id = $_GET['id'];
 $nome = $_POST['nome'];
 $especie = $_POST['especie'];
