@@ -44,19 +44,19 @@ if (isset($_GET['valor'])) {
             require_once "conexao.php";
 
             // SELECT * FROM usuario WHERE nome LIKE "%z%" OR apelido LIKE "%z%";
-            $sql = "SELECT * FROM cliente WHERE nome LIKE %z%";
+            $sql = "SELECT * FROM cliente WHERE nome LIKE ?";
             $comando = mysqli_prepare($conexao, $sql);
 
-            mysqli_stmt_bind_param($comando, "ss", $valor, $valor);
+            mysqli_stmt_bind_param($comando, "s", $valor);
 
             mysqli_stmt_execute($comando);
             $cliente = mysqli_stmt_get_result($comando);
 
-            while ($cliente = mysqli_fetch_array($cliente)) {
+            while ($clientes = mysqli_fetch_array($cliente)) {
     ?>
                 <div>
-                    <p>Nome: <?php echo $cliente['nome']; ?></p>
-                    <p>Email: <?php echo $cliente['email']; ?></p>
+                    <p>Nome: <?php echo $clientes['nome']; ?></p>
+                    <p>Email: <?php echo $clientes['email']; ?></p>
 
                 </div>
             <?php
@@ -74,5 +74,4 @@ if (isset($_GET['valor'])) {
     }
     ?>
 </body>
-
 </html>

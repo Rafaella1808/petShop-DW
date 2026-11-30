@@ -33,6 +33,7 @@
         $resultados = mysqli_query($conexao, $sql);
         
         while ($linha = mysqli_fetch_array($resultados)) {
+            $idanimais = $linha['idanimais'];
             $nome = $linha['nome'];
             $especie = $linha['especie'];
             $raca = $linha['raca'];
@@ -47,12 +48,14 @@
                 echo "<td>$idade</td>";
                 echo "<td>$sexo</td>";
                 echo "<td>$foto</td>";
+                echo "<td><a href='editar_animais.php?id=$idanimais'>Editar</a></td>";
+
 
         }
 ?>
     </table>
     <br>
-        <a href="editar_animais.php"> Editar informações.</a> <br> <br>
+
 
 </body>
 </html>

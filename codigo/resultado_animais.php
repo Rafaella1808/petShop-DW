@@ -2,13 +2,12 @@
 session_start();
 require_once "conexao.php";
 
-if (!isset($_SESSION['idaniamis'])) {
-    header("Location: index.php");
-    exit;
-}
+// if (!isset($_SESSION['idaniamis'])) {
+//     header("Location: index.php");
+//     exit;
+// }
 
-$id = $_SESSION['idanimais'];
-
+$id = $_GET['id'];
 $nome = $_POST['nome'];
 $especie = $_POST['especie'];
 $raca = $_POST['raca'];
@@ -51,11 +50,11 @@ if ($_FILES['foto']['name'] != "") {
 }
 
 
-$sql = "UPDATE animais SET nome = ?, especie = ?, raca = ?, idade = ?, sexo = ?, idcliente = ? WHERE idanimais = ?";
+$sql = "UPDATE animais SET nome = ?, especie = ?, raca = ?, idade = ?, sexo = ?, foto = ?, idcliente = ? WHERE idanimais = ?";
 
 $comando = mysqli_prepare($conexao, $sql);
 
-mysqli_stmt_bind_param($comando, "sssissi", $nome, $especie, $raca, $idade, $sexo, $nome_arquivo, $idcliente);
+mysqli_stmt_bind_param($comando, "sssissii", $nome, $especie, $raca, $idade, $sexo, $nome_arquivo, $idcliente, $id);
 
 mysqli_stmt_execute($comando);
 
