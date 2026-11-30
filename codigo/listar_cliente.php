@@ -12,7 +12,7 @@
     </style>
 </head>
 <body>
-    <h2>Lista dos Clientes</h2>
+     <h2>Lista dos Clientes</h2>
 
     <table>
         <tr>
@@ -21,7 +21,7 @@
             <td>telefone</td>
             <td>email</td>
             <td>endereco</td>
-           
+            <td>EDITAR</td>
         </tr>
         <?php
         require_once "conexao.php";
@@ -30,25 +30,24 @@
         
         $resultados = mysqli_query($conexao, $sql);
         
-       
         while ($linha = mysqli_fetch_array($resultados)) {
+            $idcliente = $linha['idcliente'];
             $nome = $linha['nome'];
             $telefone = $linha['telefone'];
             $email = $linha['email'];
             $endereco = $linha['endereco'];
-           
+
             echo "<tr>";
-                echo "<td>$nome</td>";
-                echo "<td>$telefone</td>";
-                echo "<td>$email</td>";
-                echo "<td>$endereco</td>";
-            
+            echo "<td>$nome</td>";
+            echo "<td>$telefone</td>";
+            echo "<td>$email</td>";
+            echo "<td>$endereco</td>";
+            echo "<td><a href='editar_cliente.php?id=$idcliente'>Editar</a></td>";
+
         }
 ?>
     </table>
-<br>
-    <a href="editar_cliente.php"> Editar informações.</a> <br> <br>
-
+    <br>
 
 </body>
 </html>

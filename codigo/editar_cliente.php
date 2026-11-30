@@ -2,6 +2,8 @@
 session_start();
 require_once "conexao.php";
 
+$id = $_GET['id'];
+
 $sql = "SELECT * FROM cliente WHERE idcliente = ?";
 
 $comando = mysqli_prepare($conexao, $sql);
@@ -15,7 +17,6 @@ $resultado = mysqli_stmt_get_result($comando);
 $l = mysqli_fetch_array($resultado);
 
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,10 +25,9 @@ $l = mysqli_fetch_array($resultado);
     <title>editar cliente</title>
 </head>
 <body>
-<h1>Editar Cliente</h1>
+    <h1>Editar Cliente</h1>
 
-<form action="resultado_cliente.php" method="post">
-
+<form action="resultado_cliente.php?id=<?php echo $id; ?>" method="post" enctype="multipart/form-data">
     Nome:<br>
     <input type="text" name="nome"
     value="<?php echo $l['nome']; ?>">
@@ -49,11 +49,8 @@ $l = mysqli_fetch_array($resultado);
     <br><br>
 
     <input type="submit" value="Salvar alterações">
-
 </form>
 
-    <br>
-    <a href="tela_principal.php">Voltar</a>
-
+    <a href="listar_cliente.php">Voltar</a>
 </body>
 </html>
