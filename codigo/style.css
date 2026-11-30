@@ -42,7 +42,7 @@ button, input[type="submit"] {
     cursor: pointer;
 }
 button:hover, 
-    input[type="submint"]:hover {
+    input[type="submit"]:hover {
     background-color: #1d593b;
 }
 
